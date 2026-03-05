@@ -1,0 +1,33 @@
+/* image size*/
+.image-show img {
+        display: block;
+        width: 150px;
+        height: 100px;
+}
+
+/* image list*/
+.image-list {
+        display: flex;
+        margin: 25px 10px 0;
+        flex-wrap: wrap;
+}
+
+/* saerch bar*/
+.search-bar {
+        display: flex;
+        justify-content: center; /* Centers horizontally */
+        align-items: center;  
+}
+
+.search-bar form {
+       display: flex;
+       flex-direction: column;
+       width: 200px;
+}
+
+.search-bar form > label {
+          display: block;
+          margin-bottom: 10px;
+}
+
+
